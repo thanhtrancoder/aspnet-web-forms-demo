@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Code\\ASP.NET\\Johnny\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA325532-7629-4DE9-B1AC-E757CC87E68B}|Johnny\\Johnny.csproj|d:\\code\\asp.net\\johnny\\johnny\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{EA325532-7629-4DE9-B1AC-E757CC87E68B}|Johnny\\Johnny.csproj|solutionrelative:johnny\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "D:\\Code\\ASP.NET\\Johnny\\Johnny\\Default.aspx",
+              "RelativeDocumentMoniker": "Johnny\\Default.aspx",
+              "ToolTip": "D:\\Code\\ASP.NET\\Johnny\\Johnny\\Default.aspx",
+              "RelativeToolTip": "Johnny\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-05T15:02:53.527Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
